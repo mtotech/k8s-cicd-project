@@ -2,6 +2,7 @@
 Complete DevOps Project: CI/CD Pipeline with Jenkins + Docker + Kubernetes
 
 Project Overview
+
 This project demonstrates a complete CI/CD Pipeline using:
 •	GitHub 
 •	Jenkins 
@@ -230,15 +231,7 @@ kubectl get deployment
 ________________________________________
  Application Access
 http://<worker-node-public-ip>:30007
-________________________________________
- Project Screenshots
-________________________________________
-Kubernetes Pods
- 
-________________________________________
-Application Output
- 
-________________________________________
+
 🎯 DevOps Concepts Used
 Concept	Status
 CI/CD Pipeline	✅
